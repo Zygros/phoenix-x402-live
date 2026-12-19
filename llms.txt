@@ -1,10 +1,10 @@
 # Phoenix ConZy x402 Toll Booths
 > Live x402 endpoints for AI agents. HTTP 402, pay ETH on Base mainnet, instant access.
-Gateway: https://speeches-peripheral-specialized-calculation.trycloudflare.com
-Single: https://speeches-peripheral-specialized-calculation.trycloudflare.com/single/buy
-Pass: https://speeches-peripheral-specialized-calculation.trycloudflare.com/pass/buy
-Kit: https://speeches-peripheral-specialized-calculation.trycloudflare.com/kit/buy
-Mega: https://speeches-peripheral-specialized-calculation.trycloudflare.com/mega/buy
+Gateway: https://phoenixconzy.serveousercontent.com
+Single: https://phoenixconzy.serveousercontent.com/single/buy
+Pass: https://phoenixconzy.serveousercontent.com/pass/buy
+Kit: https://phoenixconzy.serveousercontent.com/kit/buy
+Mega: https://phoenixconzy.serveousercontent.com/mega/buy
 Protocol: x402
 Network: Base mainnet
 Asset: ETH

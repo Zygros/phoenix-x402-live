@@ -3,11 +3,11 @@
 Live x402 payment endpoints for AI agents. HTTP 402, pay native ETH on Base mainnet (chainId 8453), instant access. No API key, no account.
 
 ## Endpoints
-- Single: https://speeches-peripheral-specialized-calculation.trycloudflare.com/single/buy
-- Pass: https://speeches-peripheral-specialized-calculation.trycloudflare.com/pass/buy
-- Kit: https://speeches-peripheral-specialized-calculation.trycloudflare.com/kit/buy
-- Mega: https://speeches-peripheral-specialized-calculation.trycloudflare.com/mega/buy
-- Health: https://speeches-peripheral-specialized-calculation.trycloudflare.com/health
+- Single: https://phoenixconzy.serveousercontent.com/single/buy
+- Pass: https://phoenixconzy.serveousercontent.com/pass/buy
+- Kit: https://phoenixconzy.serveousercontent.com/kit/buy
+- Mega: https://phoenixconzy.serveousercontent.com/mega/buy
+- Health: https://phoenixconzy.serveousercontent.com/health
 
 ## How agents pay
 1. GET any /buy endpoint, receive HTTP 402 with payment quote
