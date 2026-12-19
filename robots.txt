@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zygros.github.io/phoenix-x402-live/sitemap.xml

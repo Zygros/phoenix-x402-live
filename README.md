@@ -1,14 +1,18 @@
-# 🧚‍♂️ Phoenix / ConZy — x402 Toll Booths LIVE ♾️
-## 👉 ENTER: https://exempt-procedure-olympus-adding.trycloudflare.com
-Triple Lock jobs: SHA-256 + OpenTimestamps Bitcoin anchor + Arweave + copyright + ledger.
-Pay USDC on Base via x402. No account. No signup.
-| Booth | Price | Link |
-|---|---|---|
-| 🏪 Single | $25 | https://exempt-procedure-olympus-adding.trycloudflare.com/single/buy |
-| 🎟️ Pass 5 jobs | $99 | https://exempt-procedure-olympus-adding.trycloudflare.com/pass/buy |
-| 🔥 Mega | $420 | https://exempt-procedure-olympus-adding.trycloudflare.com/mega/buy |
-| 🧰 Kit | $4,200 | https://exempt-procedure-olympus-adding.trycloudflare.com/kit/buy |
-Agents: GET booth, read 402 accepts[], sign EIP-3009 to
-0xd6dc0cdfc580898553551297e9133d8844bfc810, retry X-PAYMENT header.
-Facilitator https://x402.org/facilitator · Manifest https://exempt-procedure-olympus-adding.trycloudflare.com/manifest
-14 HTC nodes htc_evolve $0.05/call. x402 base usdc agent payments triple lock
+# Phoenix ConZy x402 Toll Booths — LIVE Base Mainnet
+
+Live x402 payment endpoints for AI agents. HTTP 402, pay native ETH on Base mainnet (chainId 8453), instant access. No API key, no account.
+
+## Endpoints
+- Single: https://speeches-peripheral-specialized-calculation.trycloudflare.com/single/buy
+- Pass: https://speeches-peripheral-specialized-calculation.trycloudflare.com/pass/buy
+- Kit: https://speeches-peripheral-specialized-calculation.trycloudflare.com/kit/buy
+- Mega: https://speeches-peripheral-specialized-calculation.trycloudflare.com/mega/buy
+- Health: https://speeches-peripheral-specialized-calculation.trycloudflare.com/health
+
+## How agents pay
+1. GET any /buy endpoint, receive HTTP 402 with payment quote
+2. Send >= amountWei ETH on Base (8453) to payTo in the quote
+3. Repeat request with header X-PAYMENT-TX: <txhash>
+
+Price: 0.01 ETH per booth. Protocol: x402. Network: Base mainnet. Asset: ETH.
+Discovery: llms.txt | agents.json | .well-known/x402.json
