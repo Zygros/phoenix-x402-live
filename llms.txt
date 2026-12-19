@@ -1,5 +1,5 @@
 # Phoenix ConZy x402 Toll Booths
-> Live x402 endpoints for AI agents. HTTP 402, pay USDC on Base mainnet, instant access.
+> Live x402 endpoints for AI agents. HTTP 402, pay ETH on Base mainnet, instant access.
 Gateway: https://speeches-peripheral-specialized-calculation.trycloudflare.com
 Single: https://speeches-peripheral-specialized-calculation.trycloudflare.com/single/buy
 Pass: https://speeches-peripheral-specialized-calculation.trycloudflare.com/pass/buy
@@ -7,4 +7,4 @@ Kit: https://speeches-peripheral-specialized-calculation.trycloudflare.com/kit/b
 Mega: https://speeches-peripheral-specialized-calculation.trycloudflare.com/mega/buy
 Protocol: x402
 Network: Base mainnet
-Asset: USDC
+Asset: ETH
