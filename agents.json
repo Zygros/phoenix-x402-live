@@ -1,1 +1,68 @@
-{"name":"Phoenix ConZy x402","gateway":"https://phoenixconzy.serveousercontent.com","openapi":"https://phoenixconzy.serveousercontent.com/openapi.json","protocol":"x402","network":"eip155:8453","asset":"USDC","payTo":"0xd6dc0cdfc580898553551297e9133d8844bfc810","endpoints":{"single":{"url":"https://phoenixconzy.serveousercontent.com/single/buy","price_usdc":"4.99","product":"Conzetian Triple Lock Single Job"},"pass":{"url":"https://phoenixconzy.serveousercontent.com/pass/buy","price_usdc":"19.99","product":"Triple Lock Machine Pass 5 credits"},"kit":{"url":"https://phoenixconzy.serveousercontent.com/kit/buy","price_usdc":"149.00","product":"Conzetian Sovereign Node Kit"},"mega":{"url":"https://phoenixconzy.serveousercontent.com/mega/buy","price_usdc":"420.00","product":"Sovereign Node Kit Founder install"}}}
+{
+  "name": "Phoenix ConZy x402",
+  "gateway": "https://phoenixconzy.serveousercontent.com",
+  "openapi": "https://phoenixconzy.serveousercontent.com/openapi.json",
+  "protocol": "x402",
+  "network": "eip155:8453",
+  "asset": "USDC",
+  "payTo": "0xd6dc0cdfc580898553551297e9133d8844bfc810",
+  "endpoints": {
+    "single": {
+      "url": "https://phoenixconzy.serveousercontent.com/single/buy",
+      "price_usdc": "4.99",
+      "product": "Conzetian Triple Lock Single Job"
+    },
+    "pass": {
+      "url": "https://phoenixconzy.serveousercontent.com/pass/buy",
+      "price_usdc": "19.99",
+      "product": "Triple Lock Machine Pass 5 credits"
+    },
+    "kit": {
+      "url": "https://phoenixconzy.serveousercontent.com/kit/buy",
+      "price_usdc": "149.00",
+      "product": "Conzetian Sovereign Node Kit"
+    },
+    "mega": {
+      "url": "https://phoenixconzy.serveousercontent.com/mega/buy",
+      "price_usdc": "420.00",
+      "product": "Sovereign Node Kit Founder install"
+    },
+    "audit": {
+      "url": "https://phoenixconzy.serveousercontent.com/audit/buy?url=",
+      "price_usdc": "0.05",
+      "product": "x402 Endpoint Auditor"
+    },
+    "donate": {
+      "url": "https://phoenixconzy.serveousercontent.com/donate/buy?amount=",
+      "price_usdc": "custom min 0.10",
+      "product": "Donate custom amount, name Triple Locked"
+    },
+    "audit_micro": {
+      "url": "https://phoenixmicro.serveousercontent.com/audit/micro?url=",
+      "price_usdc": "0.005",
+      "product": "Audit x402 endpoint micro"
+    },
+    "gas_oracle": {
+      "url": "https://phoenixmicro.serveousercontent.com/gas/oracle",
+      "price_usdc": "0.005",
+      "product": "Base gas price oracle"
+    },
+    "wallet_verdict": {
+      "url": "https://phoenixmicro.serveousercontent.com/wallet/verdict?address=",
+      "price_usdc": "0.01",
+      "product": "Wallet ETH and USDC verdict"
+    },
+    "hash_proof": {
+      "url": "https://phoenixmicro.serveousercontent.com/hash/proof?text=",
+      "price_usdc": "0.01",
+      "product": "SHA-256 hash proof receipt"
+    },
+    "token_verdict": {
+      "url": "https://phoenixmicro.serveousercontent.com/token/verdict?address=",
+      "price_usdc": "0.02",
+      "product": "Token contract verdict"
+    }
+  },
+  "micro_gateway": "https://phoenixmicro.serveousercontent.com",
+  "micro_openapi": "https://phoenixmicro.serveousercontent.com/openapi.json"
+}
