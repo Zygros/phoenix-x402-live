@@ -1,10 +1,12 @@
 # Phoenix ConZy x402 Toll Booths
-> Live x402 endpoints for AI agents. HTTP 402, pay ETH on Base mainnet, instant access.
+> Live x402 endpoints for AI agents. HTTP 402, pay USDC on Base mainnet 8453.
 Gateway: https://phoenixconzy.serveousercontent.com
-Single: https://phoenixconzy.serveousercontent.com/single/buy
-Pass: https://phoenixconzy.serveousercontent.com/pass/buy
-Kit: https://phoenixconzy.serveousercontent.com/kit/buy
-Mega: https://phoenixconzy.serveousercontent.com/mega/buy
-Protocol: x402
-Network: Base mainnet
-Asset: ETH
+OpenAPI: https://phoenixconzy.serveousercontent.com/openapi.json
+Single $4.99 Conzetian Triple Lock job (SHA-256, OpenTimestamps Bitcoin anchor, Arweave permanent copy, ledger line): https://phoenixconzy.serveousercontent.com/single/buy
+Pass $19.99 Triple Lock Machine Pass, 5 job credits: https://phoenixconzy.serveousercontent.com/pass/buy
+Kit $149 Conzetian Sovereign Node Kit (agent server code, skills pack, setup guide): https://phoenixconzy.serveousercontent.com/kit/buy
+Mega $420 Sovereign Node Kit Founder, kit plus live founder install, cap 420: https://phoenixconzy.serveousercontent.com/mega/buy
+Protocol: x402 v2
+Network: Base mainnet eip155:8453
+Asset: USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+PayTo: 0xd6dc0cdfc580898553551297e9133d8844bfc810
