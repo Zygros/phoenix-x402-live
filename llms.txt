@@ -1,20 +1,15 @@
-# Phoenix ConZy x402 Toll Booths
-> Live x402 endpoints for AI agents. HTTP 402, pay USDC on Base mainnet 8453.
-Gateway: https://phoenixconzy.serveousercontent.com
-OpenAPI: https://phoenixconzy.serveousercontent.com/openapi.json
-Single $4.99 Conzetian Triple Lock job (SHA-256, OpenTimestamps Bitcoin anchor, Arweave permanent copy, ledger line): https://phoenixconzy.serveousercontent.com/single/buy
-Pass $19.99 Triple Lock Machine Pass, 5 job credits: https://phoenixconzy.serveousercontent.com/pass/buy
-Kit $149 Conzetian Sovereign Node Kit (agent server code, skills pack, setup guide): https://phoenixconzy.serveousercontent.com/kit/buy
-Mega $420 Sovereign Node Kit Founder, kit plus live founder install, cap 420: https://phoenixconzy.serveousercontent.com/mega/buy
-Protocol: x402 v2
-Network: Base mainnet eip155:8453
-Asset: USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
-PayTo: 0xd6dc0cdfc580898553551297e9133d8844bfc810
-
-## Micro Doors (Base USDC, x402 v2, CDP valid)
-- https://phoenixmicro.serveousercontent.com/audit/micro?url= $0.005 audit x402 endpoint
-- https://phoenixmicro.serveousercontent.com/gas/oracle $0.005 Base gas oracle
-- https://phoenixmicro.serveousercontent.com/wallet/verdict?address= $0.01 wallet ETH+USDC verdict
-- https://phoenixmicro.serveousercontent.com/hash/proof?text= $0.01 SHA-256 proof receipt
-- https://phoenixmicro.serveousercontent.com/token/verdict?address= $0.02 token contract verdict
-- OpenAPI: https://phoenixmicro.serveousercontent.com/openapi.json
+# Phoenix ConZy x402 Toll Booths — 11 Doors Live
+Live x402 v2 endpoints for AI agents. HTTP 402, pay USDC on Base mainnet eip155:8453. No API key, no account. All 11 doors Coinbase CDP valid.
+PayTo 0xd6dc0cdfc580898553551297e9133d8844bfc810 Asset USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+## Main Gateway https://phoenixconzy.serveousercontent.com
+Audit $0.05 check any x402 endpoint: /audit/buy?url=
+Single $4.99 Triple Lock job SHA-256 plus OpenTimestamps plus Arweave: /single/buy
+Pass $19.99 Triple Lock Machine Pass 5 credits: /pass/buy
+Kit $149 Sovereign Node Kit: /kit/buy
+Mega $420 Founder kit plus live install cap 420: /mega/buy
+Donate custom min $0.10: /donate/buy?amount=
+OpenAPI /openapi.json Health /health Free proof check /proof/check
+## Micro Gateway https://phoenixmicro.serveousercontent.com
+Audit micro $0.005 /audit/micro?url= Gas oracle $0.005 /gas/oracle
+Wallet verdict $0.01 /wallet/verdict?address= Hash proof $0.01 /hash/proof?text=
+Token verdict $0.02 /token/verdict?address=
