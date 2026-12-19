@@ -1,0 +1,6 @@
+# Phoenix ConZy x402 Toll Booths
+> Live x402 payment endpoints for AI agents. Pay USDC on Base, get instant access.
+Base: https://zygros.github.io/phoenix-x402-live
+Booths: G0 through G16
+Protocol: x402, HTTP 402 Payment Required
+Network: Base mainnet, USDC
