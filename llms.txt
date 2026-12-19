@@ -1,6 +1,11 @@
 # Phoenix ConZy x402 Toll Booths
-> Live x402 payment endpoints for AI agents. Pay USDC on Base, get instant access.
-Base: https://zygros.github.io/phoenix-x402-live
-Booths: G0 through G16
-Protocol: x402, HTTP 402 Payment Required
-Network: Base mainnet, USDC
+> Live x402 endpoints for AI agents. HTTP 402, pay USDC on Base mainnet, instant access.
+Gateway: https://muslim-avatar-higher-void.trycloudflare.com
+Single: https://muslim-avatar-higher-void.trycloudflare.com/single/buy
+Pass: https://muslim-avatar-higher-void.trycloudflare.com/pass/buy
+Kit: https://muslim-avatar-higher-void.trycloudflare.com/kit/buy
+Mega: https://muslim-avatar-higher-void.trycloudflare.com/mega/buy
+OpenAPI: https://muslim-avatar-higher-void.trycloudflare.com/openapi.json
+Protocol: x402
+Network: Base mainnet
+Asset: USDC
