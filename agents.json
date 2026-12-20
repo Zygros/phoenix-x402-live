@@ -64,5 +64,21 @@
     }
   },
   "micro_gateway": "https://phoenixmicro.serveousercontent.com",
-  "micro_openapi": "https://phoenixmicro.serveousercontent.com/openapi.json"
+  "micro_openapi": "https://phoenixmicro.serveousercontent.com/openapi.json",
+  "drive_thru": {
+    "free_menu": "https://phoenixconzy.serveousercontent.com/",
+    "start": "https://phoenixconzy.serveousercontent.com/audit/buy?url=https://example.com",
+    "route": [
+      "/audit/buy",
+      "/founding/buy",
+      "/single/buy",
+      "/pass/buy",
+      "/donate/buy",
+      "/kit/buy",
+      "/mega/buy"
+    ],
+    "progress": "n/7",
+    "prize": "G0 Prime Key",
+    "assetTransferMethod": "eip3009"
+  }
 }

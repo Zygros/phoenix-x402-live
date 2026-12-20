@@ -19,3 +19,8 @@ GET https://phoenixconzy.serveousercontent.com/founding/buy returns 402 amount 1
 ## All Doors Public Via Gateway
 https://phoenixconzy.serveousercontent.com/8000/ /8001/ /8080/ /8402/ /8430/ /8431/ /8432/ /8433/ /8434/health /8899/ /8902/
 Micro https://phoenixmicro.serveousercontent.com/health Eyes https://phoenixeyes.serveousercontent.com/
+
+## Drive-Thru Live
+Free menu GET https://phoenixconzy.serveousercontent.com/ returns 200 route progress prize.
+Start Audit $0.05: GET /audit/buy?url=https://example.com returns 402 x402Version 2 exact eip155:8453 amount 50000 asset USDC payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810 extra.assetTransferMethod eip3009.
+Route 1/7 audit, 2/7 founding, 3/7 single, 4/7 pass, 5/7 donate, 6/7 kit, 7/7 mega. Every 402 and paid receipt returns drive_thru next_booth progress prize G0 Prime Key.
