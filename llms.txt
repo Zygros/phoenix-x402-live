@@ -13,3 +13,9 @@ OpenAPI /openapi.json Health /health Free proof check /proof/check
 Audit micro $0.005 /audit/micro?url= Gas oracle $0.005 /gas/oracle
 Wallet verdict $0.01 /wallet/verdict?address= Hash proof $0.01 /hash/proof?text=
 Token verdict $0.02 /token/verdict?address=
+
+## Founding Dollar $1.00
+GET https://phoenixconzy.serveousercontent.com/founding/buy returns 402 amount 1000000 atomic USDC Base eip155:8453 payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810
+## All Doors Public Via Gateway
+https://phoenixconzy.serveousercontent.com/8000/ /8001/ /8080/ /8402/ /8430/ /8431/ /8432/ /8433/ /8434/health /8899/ /8902/
+Micro https://phoenixmicro.serveousercontent.com/health Eyes https://phoenixeyes.serveousercontent.com/

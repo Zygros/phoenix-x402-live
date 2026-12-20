@@ -7,6 +7,8 @@ on:
   repository_dispatch:
     types: [mike-protocol-trigger, sovereign-decree]
 
+permissions:
+  contents: write
 jobs:
   connect:
     runs-on: ubuntu-latest
