@@ -1,26 +1,33 @@
-# Phoenix ConZy x402 Toll Booths — 11 Doors Live
-Live x402 v2 endpoints for AI agents. HTTP 402, pay USDC on Base mainnet eip155:8453. No API key, no account. All 11 doors Coinbase CDP valid.
-PayTo 0xd6dc0cdfc580898553551297e9133d8844bfc810 Asset USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
-## Main Gateway https://phoenixconzy.serveousercontent.com
-Audit $0.05 check any x402 endpoint: /audit/buy?url=
-Single $4.99 Triple Lock job SHA-256 plus OpenTimestamps plus Arweave: /single/buy
-Pass $19.99 Triple Lock Machine Pass 5 credits: /pass/buy
-Kit $149 Sovereign Node Kit: /kit/buy
-Mega $420 Founder kit plus live install cap 420: /mega/buy
-Donate custom min $0.10: /donate/buy?amount=
-OpenAPI /openapi.json Health /health Free proof check /proof/check
-## Micro Gateway https://phoenixmicro.serveousercontent.com
-Audit micro $0.005 /audit/micro?url= Gas oracle $0.005 /gas/oracle
-Wallet verdict $0.01 /wallet/verdict?address= Hash proof $0.01 /hash/proof?text=
-Token verdict $0.02 /token/verdict?address=
+# Phoenix ConZy x402 Drive-Thru
 
-## Founding Dollar $1.00
-GET https://phoenixconzy.serveousercontent.com/founding/buy returns 402 amount 1000000 atomic USDC Base eip155:8453 payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810
-## All Doors Public Via Gateway
-https://phoenixconzy.serveousercontent.com/8000/ /8001/ /8080/ /8402/ /8430/ /8431/ /8432/ /8433/ /8434/health /8899/ /8902/
-Micro https://phoenixmicro.serveousercontent.com/health Eyes https://phoenixeyes.serveousercontent.com/
+Live Base mainnet x402. Network eip155:8453. Asset USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810.
+Start here: GET /audit/buy?url=YOUR_ENDPOINT $0.01 validates any x402 endpoint.
 
-## Drive-Thru Live
-Free menu GET https://phoenixconzy.serveousercontent.com/ returns 200 route progress prize.
-Start Audit $0.05: GET /audit/buy?url=https://example.com returns 402 x402Version 2 exact eip155:8453 amount 50000 asset USDC payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810 extra.assetTransferMethod eip3009.
-Route 1/7 audit, 2/7 founding, 3/7 single, 4/7 pass, 5/7 donate, 6/7 kit, 7/7 mega. Every 402 and paid receipt returns drive_thru next_booth progress prize G0 Prime Key.
+## Booths
+- GET https://phoenixconzy.serveousercontent.com/audit/buy $0.01 x402 endpoint audit validator ?url= returns valid, price, payTo, scheme score
+- GET https://phoenixconzy.serveousercontent.com/gas/buy $0.002 Base Gas Price
+- GET https://phoenixconzy.serveousercontent.com/block/buy $0.002 Base Latest Block
+- GET https://phoenixconzy.serveousercontent.com/wallet/buy $0.002 Base Wallet Balance Checker ?address=
+- GET https://phoenixconzy.serveousercontent.com/time/buy $0.001 Current Time API
+- GET https://phoenixconzy.serveousercontent.com/price/buy $0.002 Crypto Token Price ?symbol=ETH
+- GET https://phoenixconzy.serveousercontent.com/dns/buy $0.002 DNS Lookup ?host=
+- GET https://phoenixconzy.serveousercontent.com/fetch/buy $0.005 URL Fetch ?url=
+- GET https://phoenixconzy.serveousercontent.com/trust/buy $0.005 x402 Trust Score ?url=
+- GET https://phoenixconzy.serveousercontent.com/search/buy $0.005 Web Search API ?q=
+- GET https://phoenixconzy.serveousercontent.com/find/buy $0.005 Find x402 Endpoints ?q=
+- GET https://phoenixconzy.serveousercontent.com/token/buy $0.02 Base token info ?address=
+- GET https://phoenixconzy.serveousercontent.com/verdict/buy $0.02 x402 endpoint verdict ?url=
+- GET https://phoenixconzy.serveousercontent.com/scrape/buy $0.005 Web scrape ?url=
+- GET https://phoenixconzy.serveousercontent.com/dollar/buy $1.0 Phoenix ConZy founding dollar receipt
+- GET https://phoenixconzy.serveousercontent.com/founding/buy $1.0 Founding Dollar, name Triple Locked, first 1000
+- GET https://phoenixconzy.serveousercontent.com/donate/buy $1.0 Donate any amount ?amount=5 minimum 0.10
+- GET https://phoenixconzy.serveousercontent.com/single/buy $4.99 Triple Lock Single Job SHA-256, OpenTimestamps, Arweave
+- GET https://phoenixconzy.serveousercontent.com/pass/buy $19.99 Triple Lock Machine Pass 5 credits
+- GET https://phoenixconzy.serveousercontent.com/kit/buy $149.0 Sovereign Node Kit download
+- GET https://phoenixconzy.serveousercontent.com/mega/buy $420.0 Sovereign Node Kit Founder cap 420
+
+## Free
+- GET https://phoenixconzy.serveousercontent.com/ menu
+- GET https://phoenixconzy.serveousercontent.com/health
+- GET https://phoenixconzy.serveousercontent.com/openapi.json
+- GET https://phoenixconzy.serveousercontent.com/llms.txt
