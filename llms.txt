@@ -31,3 +31,6 @@ Start here: GET /audit/buy?url=YOUR_ENDPOINT $0.01 validates any x402 endpoint.
 - GET https://phoenixconzy.serveousercontent.com/health
 - GET https://phoenixconzy.serveousercontent.com/openapi.json
 - GET https://phoenixconzy.serveousercontent.com/llms.txt
+
+## MCP
+- POST https://phoenixconzy.serveousercontent.com/mcp JSON-RPC tools: x402_audit, base_gas_price, dns_lookup, url_fetch, web_search

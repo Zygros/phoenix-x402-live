@@ -32,3 +32,7 @@ GET https://phoenixconzy.serveousercontent.com/audit/buy?url=YOUR_X402_ENDPOINT
 Free: https://phoenixconzy.serveousercontent.com/ menu, https://phoenixconzy.serveousercontent.com/health, https://phoenixconzy.serveousercontent.com/openapi.json, https://phoenixconzy.serveousercontent.com/llms.txt, https://phoenixconzy.serveousercontent.com/agents.json
 
 402 response carries PAYMENT-REQUIRED header, exact scheme, USDC Base.
+
+## MCP Server
+
+POST `https://phoenixconzy.serveousercontent.com/mcp` JSON-RPC. Tools: `x402_audit`, `base_gas_price`, `dns_lookup`, `url_fetch`, `web_search`. Tools return x402 buy URL, pay USDC Base, GET result.

@@ -133,5 +133,13 @@
    "description": "Sovereign Node Kit Founder cap 420",
    "buy": "https://phoenixconzy.serveousercontent.com/mega/buy"
   }
+ ],
+ "mcp": "https://phoenixconzy.serveousercontent.com/mcp",
+ "mcp_tools": [
+  "x402_audit",
+  "base_gas_price",
+  "dns_lookup",
+  "url_fetch",
+  "web_search"
  ]
 }
