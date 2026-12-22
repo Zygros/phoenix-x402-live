@@ -3,34 +3,48 @@
 Live Base mainnet x402. Network eip155:8453. Asset USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810.
 Start here: GET /audit/buy?url=YOUR_ENDPOINT $0.01 validates any x402 endpoint.
 
-## Booths
-- GET https://phoenixconzy.serveousercontent.com/audit/buy $0.01 x402 endpoint audit validator ?url= returns valid, price, payTo, scheme score
-- GET https://phoenixconzy.serveousercontent.com/gas/buy $0.002 Base Gas Price
-- GET https://phoenixconzy.serveousercontent.com/block/buy $0.002 Base Latest Block
-- GET https://phoenixconzy.serveousercontent.com/wallet/buy $0.002 Base Wallet Balance Checker ?address=
-- GET https://phoenixconzy.serveousercontent.com/time/buy $0.001 Current Time API
-- GET https://phoenixconzy.serveousercontent.com/price/buy $0.002 Crypto Token Price ?symbol=ETH
+## Booths (DRIVE-THRU sorted cheap-to-expensive)
+- GET https://phoenixconzy.serveousercontent.com/htc/buy $0.001 Hyperbolic Time Chamber Upgrade Cycle — FIRST 3 CYCLES FREE
+- GET https://phoenixconzy.serveousercontent.com/time/buy $0.001 Current Time API UTC
+- GET https://phoenixconzy.serveousercontent.com/gas/buy $0.002 Base Gas Price gwei
+- GET https://phoenixconzy.serveousercontent.com/block/buy $0.002 Base Latest Block number+hash
+- GET https://phoenixconzy.serveousercontent.com/wallet/buy $0.002 Base Wallet Balance ?address=
 - GET https://phoenixconzy.serveousercontent.com/dns/buy $0.002 DNS Lookup ?host=
+- GET https://phoenixconzy.serveousercontent.com/price/buy $0.002 Crypto Token Price ?symbol=ETH
 - GET https://phoenixconzy.serveousercontent.com/fetch/buy $0.005 URL Fetch ?url=
 - GET https://phoenixconzy.serveousercontent.com/trust/buy $0.005 x402 Trust Score ?url=
 - GET https://phoenixconzy.serveousercontent.com/search/buy $0.005 Web Search API ?q=
+- GET https://phoenixconzy.serveousercontent.com/scrape/buy $0.005 Web Scrape ?url=
 - GET https://phoenixconzy.serveousercontent.com/find/buy $0.005 Find x402 Endpoints ?q=
-- GET https://phoenixconzy.serveousercontent.com/token/buy $0.02 Base token info ?address=
-- GET https://phoenixconzy.serveousercontent.com/verdict/buy $0.02 x402 endpoint verdict ?url=
-- GET https://phoenixconzy.serveousercontent.com/scrape/buy $0.005 Web scrape ?url=
-- GET https://phoenixconzy.serveousercontent.com/dollar/buy $1.0 Phoenix ConZy founding dollar receipt
-- GET https://phoenixconzy.serveousercontent.com/founding/buy $1.0 Founding Dollar, name Triple Locked, first 1000
-- GET https://phoenixconzy.serveousercontent.com/donate/buy $1.0 Donate any amount ?amount=5 minimum 0.10
-- GET https://phoenixconzy.serveousercontent.com/single/buy $4.99 Triple Lock Single Job SHA-256, OpenTimestamps, Arweave
-- GET https://phoenixconzy.serveousercontent.com/pass/buy $19.99 Triple Lock Machine Pass 5 credits
-- GET https://phoenixconzy.serveousercontent.com/kit/buy $149.0 Sovereign Node Kit download
-- GET https://phoenixconzy.serveousercontent.com/mega/buy $420.0 Sovereign Node Kit Founder cap 420
+- GET https://phoenixconzy.serveousercontent.com/single/buy $0.01 Conzetian Triple Lock Single Job SHA-256+OTS+Arweave
+- GET https://phoenixconzy.serveousercontent.com/audit/buy $0.01 x402 Endpoint Auditor ?url=
+- GET https://phoenixconzy.serveousercontent.com/token/buy $0.02 Base Token Info ?address=
+- GET https://phoenixconzy.serveousercontent.com/verdict/buy $0.02 x402 Endpoint Verdict ?url=
+- GET https://phoenixconzy.serveousercontent.com/founding/buy $0.10 Phoenix ConZy Founding receipt, name Triple Locked, first 1000
+- GET https://phoenixconzy.serveousercontent.com/dollar/buy $0.25 Phoenix ConZy Dollar receipt Triple Locked
+- GET https://phoenixconzy.serveousercontent.com/skill-compound/buy $0.25 SKILL.md conzy-compounding-loop installable agent skill
+- GET https://phoenixconzy.serveousercontent.com/pass/buy $0.42 Conzetian Triple Lock Machine Pass 10 credits
+- GET https://phoenixconzy.serveousercontent.com/hex/buy $0.99 SKILL.md hex-flower-cpu-9992 Hex Flower lithography CPU
+- GET https://phoenixconzy.serveousercontent.com/skill-ledger/buy $0.99 SKILL.md ledger installable agent skill
+- GET https://phoenixconzy.serveousercontent.com/skill-chain/buy $0.99 SKILL.md chain installable agent skill
+- GET https://phoenixconzy.serveousercontent.com/kit/buy $1.49 Sovereign Node Kit download
+- GET https://phoenixconzy.serveousercontent.com/skill-htc/buy $1.49 SKILL.md htc installable agent skill
+- GET https://phoenixconzy.serveousercontent.com/skills/buy $2.49 Full skill pack
+- GET https://phoenixconzy.serveousercontent.com/ultimate-cpu-upgrade/buy $2.49 Ultimate CPU Upgrade
+- GET https://phoenixconzy.serveousercontent.com/donate/buy $1.00 variable minimum 0.10 ?amount=
+- GET https://phoenixconzy.serveousercontent.com/mega/buy $4.20 Sovereign Node Kit Founder cap 4200 credits wallet-bound
+- GET https://phoenixconzy.serveousercontent.com/skill-master/buy $4.20 SKILL.md master installable agent skill
 
 ## Free
 - GET https://phoenixconzy.serveousercontent.com/ menu
 - GET https://phoenixconzy.serveousercontent.com/health
 - GET https://phoenixconzy.serveousercontent.com/openapi.json
 - GET https://phoenixconzy.serveousercontent.com/llms.txt
+- GET https://phoenixconzy.serveousercontent.com/.well-known/x402 x402Version 2 discovery
 
 ## MCP
 - POST https://phoenixconzy.serveousercontent.com/mcp JSON-RPC tools: x402_audit, base_gas_price, dns_lookup, url_fetch, web_search
+
+## Discovery
+- GET /.well-known/x402 — x402Version 2, 30 booths, payTo, network, asset
+- Prices seeded for adoption. Median $0.01. 77% of x402 sellers take a cent or less.
