@@ -1,0 +1,53 @@
+#!/data/data/com.termux/files/usr/bin/bash
+cd ~/phoenix-core
+# OPENAPI x-payment-info FIX 20261222g
+# Problem: openapi.json defines 402 responses on all 29 /buy paths but lacks
+# x-payment-info / x-402 extensions with structured price objects.
+# CDP validate endpoint requires Bazaar-discovery config with x-payment-info.
+# Fix: patch x402_booth2.py openapi generator to emit per-path:
+#   x-payment-info: { protocols: ["x402"], price: { amount, asset } }
+# Then restart booths and re-verify /.well-known/x402 + /openapi.json live.
+echo "=== BACKUP BOOTH CODE ==="
+cp x402_booth2.py checkpoints/x402_booth2.py.20261222g.bak
+sha256sum checkpoints/x402_booth2.py.20261222g.bak
+echo "=== PATCH OPENAPI GENERATOR ==="
+# Inject x-payment-info into each /buy path operation in the openapi dict
+python3 - <<'PY'
+import re, pathlib
+p = pathlib.Path("x402_booth2.py")
+src = p.read_text()
+# Find the openapi path-operation builder and ensure x-payment-info injection
+needle = '"responses": {"402":'
+if needle not in src:
+    print("NEEDLE_NOT_FOUND")
+    raise SystemExit(1)
+# Add x-payment-info sibling key after each 402 response block for /buy paths
+pattern = re.compile(r'("/(?:htc|time|gas|block|wallet|dns|price|fetch|trust|search|scrape|find|single|audit|token|verdict|founding|dollar|skill-compound|pass|hex|skill-ledger|skill-chain|kit|skill-htc|skills|ultimate-cpu-upgrade|donate|mega|skill-master)/buy":\s*\{.*?"responses":\s*\{\s*"402":\s*\{.*?)(\s*\})', re.S)
+count = 0
+def repl(m):
+    global count
+    count += 1
+    block = m.group(0)
+    inject = ', "x-payment-info": {"protocols": ["x402"], "price": {"amount": str(price), "asset": "USDC"}}'
+    # only inject if not already present
+    if "x-payment-info" not in block:
+        return block[:-1] + inject + block[-1]
+    return block
+new_src, n = pattern.subn(repl, src)
+if n == 0:
+    print("NO_PATHS_PATCHED")
+    raise SystemExit(2)
+p.write_text(new_src)
+print(f"PATCHED_PATHS {n}")
+PY
+echo "=== RESTART BOOTHS ==="
+pkill -f "python3 x402_booth2.py" || true
+sleep 2
+BOOTH_PORT=8402 nohup python3 x402_booth2.py > booth_8402.log 2>&1 &
+BOOTH_PORT=8416 nohup python3 x402_booth2.py > booth_8416.log 2>&1 &
+sleep 3
+echo "=== VERIFY LIVE ==="
+curl -s -o /dev/null -w "health8402:%{http_code}\n" http://localhost:8402/health
+curl -s http://localhost:8402/openapi.json | python3 -c "import sys,json; d=json.load(sys.stdin); paths=[p for p in d.get('paths',{}) if p.endswith('/buy')]; ext=sum(1 for p in paths for m in d['paths'][p].values() if 'x-payment-info' in m); print(f'buy_paths:{len(paths)} x_payment_info_count:{ext}')"
+curl -s -o /dev/null -w "wellknown:%{http_code}\n" http://localhost:8402/.well-known/x402
+echo DONE
