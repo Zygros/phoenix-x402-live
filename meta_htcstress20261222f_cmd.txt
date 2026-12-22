@@ -1,0 +1,20 @@
+#!/data/data/com.termux/files/usr/bin/bash
+cd ~/phoenix-core
+# HTC STRESS CYCLE 20261222f — SSHD audit + discovery verify + clicks delta
+echo "=== SSHD LIVE AUDIT ==="
+journalctl -u sshd --since "1 hour ago" 2>/dev/null | grep -E "Accepted|Failed|Invalid" | tail -20 || logcat -d 2>/dev/null | grep -i sshd | tail -10
+echo "=== PREAUTH CLOSE COUNT (24h) ==="
+grep -c "preauth" ~/.ssh/logs/* 2>/dev/null || echo "no local ssh logs"
+echo "=== DISCOVERY PATHS LIVE ==="
+for p in /.well-known/x402 /openapi.json /health /llms.txt /robots.txt; do
+  code=$(curl -s -o /dev/null -w "%{http_code}" "https://phoenixconzy.serveousercontent.com$p")
+  echo "$p -> $code"
+done
+echo "=== CLICKS DELTA ==="
+cur=$(wc -l < clicks.log 2>/dev/null || echo 0)
+echo "CLICKS_NOW $cur"
+echo "=== PAID CHECK ==="
+grep -c "settled\|paid" clicks.log 2>/dev/null || echo 0
+echo "=== BASE_L2 STALE PROC ==="
+ps aux | grep base_l2_8402 | grep -v grep || echo "none"
+echo DONE
