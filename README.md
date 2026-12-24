@@ -29,7 +29,7 @@ x402 service catalogue for Base mainnet. Network: `eip155:8453`; asset: USDC; pa
 | founding — Founding Dollar; first 1000 | $0.1 | GET https://conzetian.xinfinitearchitectx.workers.dev/founding/buy |
 | dollar — Phoenix ConZy founding dollar receipt | $0.25 | GET https://conzetian.xinfinitearchitectx.workers.dev/dollar/buy |
 | skill-compound — Skill compound | $0.25 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-compound/buy |
-| pass — Triple Lock Machine Pass; five credits | $0.42 | GET https://conzetian.xinfinitearchitectx.workers.dev/pass/buy |
+| pass — Triple Lock Machine Pass; ten credits | $0.42 | GET https://conzetian.xinfinitearchitectx.workers.dev/pass/buy |
 | hex — Hex | $0.99 | GET https://conzetian.xinfinitearchitectx.workers.dev/hex/buy |
 | skill-ledger — Skill ledger | $0.99 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-ledger/buy |
 | skill-chain — Skill chain | $0.99 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-chain/buy |
