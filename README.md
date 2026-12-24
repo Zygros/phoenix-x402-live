@@ -45,6 +45,7 @@ x402 service catalogue for Base mainnet. Network: `eip155:8453`; asset: USDC; pa
 
 - https://conzetian.xinfinitearchitectx.workers.dev/
 - https://conzetian.xinfinitearchitectx.workers.dev/health
+- https://conzetian.xinfinitearchitectx.workers.dev/menu
 - https://conzetian.xinfinitearchitectx.workers.dev/openapi.json
 - https://conzetian.xinfinitearchitectx.workers.dev/llms.txt
 - https://conzetian.xinfinitearchitectx.workers.dev/agent.json
