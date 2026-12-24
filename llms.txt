@@ -38,6 +38,7 @@ Start: GET https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_
 - GET https://conzetian.xinfinitearchitectx.workers.dev/skill-master/buy $4.2 — Skill master
 
 ## Free discovery
+- GET https://conzetian.xinfinitearchitectx.workers.dev/menu
 - GET https://conzetian.xinfinitearchitectx.workers.dev/health
 - GET https://conzetian.xinfinitearchitectx.workers.dev/openapi.json
 - GET https://conzetian.xinfinitearchitectx.workers.dev/agent.json
