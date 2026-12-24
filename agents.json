@@ -1,145 +1,199 @@
 {
- "name": "Phoenix ConZy x402 Drive-Thru",
- "url": "https://phoenixconzy.serveousercontent.com",
- "protocol": "x402",
- "network": "eip155:8453",
- "asset": "USDC",
- "payTo": "0xd6dc0cdfc580898553551297e9133d8844bfc810",
- "start_here": "https://phoenixconzy.serveousercontent.com/audit/buy?url=",
- "services": [
-  {
-   "path": "/audit/buy",
-   "price_usd": 0.01,
-   "description": "x402 endpoint audit validator ?url= returns valid, price, payTo, scheme score",
-   "buy": "https://phoenixconzy.serveousercontent.com/audit/buy"
-  },
-  {
-   "path": "/gas/buy",
-   "price_usd": 0.002,
-   "description": "Base Gas Price",
-   "buy": "https://phoenixconzy.serveousercontent.com/gas/buy"
-  },
-  {
-   "path": "/block/buy",
-   "price_usd": 0.002,
-   "description": "Base Latest Block",
-   "buy": "https://phoenixconzy.serveousercontent.com/block/buy"
-  },
-  {
-   "path": "/wallet/buy",
-   "price_usd": 0.002,
-   "description": "Base Wallet Balance Checker ?address=",
-   "buy": "https://phoenixconzy.serveousercontent.com/wallet/buy"
-  },
-  {
-   "path": "/time/buy",
-   "price_usd": 0.001,
-   "description": "Current Time API",
-   "buy": "https://phoenixconzy.serveousercontent.com/time/buy"
-  },
-  {
-   "path": "/price/buy",
-   "price_usd": 0.002,
-   "description": "Crypto Token Price ?symbol=ETH",
-   "buy": "https://phoenixconzy.serveousercontent.com/price/buy"
-  },
-  {
-   "path": "/dns/buy",
-   "price_usd": 0.002,
-   "description": "DNS Lookup ?host=",
-   "buy": "https://phoenixconzy.serveousercontent.com/dns/buy"
-  },
-  {
-   "path": "/fetch/buy",
-   "price_usd": 0.005,
-   "description": "URL Fetch ?url=",
-   "buy": "https://phoenixconzy.serveousercontent.com/fetch/buy"
-  },
-  {
-   "path": "/trust/buy",
-   "price_usd": 0.005,
-   "description": "x402 Trust Score ?url=",
-   "buy": "https://phoenixconzy.serveousercontent.com/trust/buy"
-  },
-  {
-   "path": "/search/buy",
-   "price_usd": 0.005,
-   "description": "Web Search API ?q=",
-   "buy": "https://phoenixconzy.serveousercontent.com/search/buy"
-  },
-  {
-   "path": "/find/buy",
-   "price_usd": 0.005,
-   "description": "Find x402 Endpoints ?q=",
-   "buy": "https://phoenixconzy.serveousercontent.com/find/buy"
-  },
-  {
-   "path": "/token/buy",
-   "price_usd": 0.02,
-   "description": "Base token info ?address=",
-   "buy": "https://phoenixconzy.serveousercontent.com/token/buy"
-  },
-  {
-   "path": "/verdict/buy",
-   "price_usd": 0.02,
-   "description": "x402 endpoint verdict ?url=",
-   "buy": "https://phoenixconzy.serveousercontent.com/verdict/buy"
-  },
-  {
-   "path": "/scrape/buy",
-   "price_usd": 0.005,
-   "description": "Web scrape ?url=",
-   "buy": "https://phoenixconzy.serveousercontent.com/scrape/buy"
-  },
-  {
-   "path": "/dollar/buy",
-   "price_usd": 1.0,
-   "description": "Phoenix ConZy founding dollar receipt",
-   "buy": "https://phoenixconzy.serveousercontent.com/dollar/buy"
-  },
-  {
-   "path": "/founding/buy",
-   "price_usd": 1.0,
-   "description": "Founding Dollar, name Triple Locked, first 1000",
-   "buy": "https://phoenixconzy.serveousercontent.com/founding/buy"
-  },
-  {
-   "path": "/donate/buy",
-   "price_usd": 1.0,
-   "description": "Donate any amount ?amount=5 minimum 0.10",
-   "buy": "https://phoenixconzy.serveousercontent.com/donate/buy"
-  },
-  {
-   "path": "/single/buy",
-   "price_usd": 4.99,
-   "description": "Triple Lock Single Job SHA-256, OpenTimestamps, Arweave",
-   "buy": "https://phoenixconzy.serveousercontent.com/single/buy"
-  },
-  {
-   "path": "/pass/buy",
-   "price_usd": 19.99,
-   "description": "Triple Lock Machine Pass 5 credits",
-   "buy": "https://phoenixconzy.serveousercontent.com/pass/buy"
-  },
-  {
-   "path": "/kit/buy",
-   "price_usd": 149.0,
-   "description": "Sovereign Node Kit download",
-   "buy": "https://phoenixconzy.serveousercontent.com/kit/buy"
-  },
-  {
-   "path": "/mega/buy",
-   "price_usd": 420.0,
-   "description": "Sovereign Node Kit Founder cap 420",
-   "buy": "https://phoenixconzy.serveousercontent.com/mega/buy"
-  }
- ],
- "mcp": "https://phoenixconzy.serveousercontent.com/mcp",
- "mcp_tools": [
-  "x402_audit",
-  "base_gas_price",
-  "dns_lookup",
-  "url_fetch",
-  "web_search"
- ]
+  "name": "Phoenix ConZy x402 Drive-Thru",
+  "url": "https://conzetian.xinfinitearchitectx.workers.dev",
+  "protocol": "x402",
+  "network": "eip155:8453",
+  "asset": "USDC",
+  "payTo": "0xd6dc0cdfc580898553551297e9133d8844bfc810",
+  "start_here": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=",
+  "services": [
+    {
+      "path": "/htc/buy",
+      "price_usd": 0.001,
+      "description": "Hyperbolic Time Chamber cycle; first three cycles free",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy"
+    },
+    {
+      "path": "/time/buy",
+      "price_usd": 0.001,
+      "description": "Current Time API",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/time/buy"
+    },
+    {
+      "path": "/gas/buy",
+      "price_usd": 0.002,
+      "description": "Base Gas Price",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/gas/buy"
+    },
+    {
+      "path": "/block/buy",
+      "price_usd": 0.002,
+      "description": "Base Latest Block",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/block/buy"
+    },
+    {
+      "path": "/wallet/buy",
+      "price_usd": 0.002,
+      "description": "Base Wallet Balance Checker; requires address",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/wallet/buy"
+    },
+    {
+      "path": "/dns/buy",
+      "price_usd": 0.002,
+      "description": "DNS Lookup; requires host",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/dns/buy"
+    },
+    {
+      "path": "/price/buy",
+      "price_usd": 0.002,
+      "description": "Crypto Token Price; symbol defaults to ETH",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/price/buy"
+    },
+    {
+      "path": "/fetch/buy",
+      "price_usd": 0.005,
+      "description": "URL Fetch; requires url",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/fetch/buy"
+    },
+    {
+      "path": "/trust/buy",
+      "price_usd": 0.005,
+      "description": "x402 Trust Score; requires url",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/trust/buy"
+    },
+    {
+      "path": "/search/buy",
+      "price_usd": 0.005,
+      "description": "Web Search API; requires q",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/search/buy"
+    },
+    {
+      "path": "/scrape/buy",
+      "price_usd": 0.005,
+      "description": "Web scrape; requires url",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/scrape/buy"
+    },
+    {
+      "path": "/find/buy",
+      "price_usd": 0.005,
+      "description": "Find x402 Endpoints; requires q",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/find/buy"
+    },
+    {
+      "path": "/single/buy",
+      "price_usd": 0.01,
+      "description": "Triple Lock Single Job: SHA-256, OpenTimestamps, Arweave",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/single/buy"
+    },
+    {
+      "path": "/audit/buy",
+      "price_usd": 0.01,
+      "description": "x402 endpoint audit validator; requires url",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy"
+    },
+    {
+      "path": "/token/buy",
+      "price_usd": 0.02,
+      "description": "Base token info; requires address",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/token/buy"
+    },
+    {
+      "path": "/verdict/buy",
+      "price_usd": 0.02,
+      "description": "x402 endpoint verdict; requires url",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/verdict/buy"
+    },
+    {
+      "path": "/founding/buy",
+      "price_usd": 0.1,
+      "description": "Founding Dollar; first 1000",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/founding/buy"
+    },
+    {
+      "path": "/dollar/buy",
+      "price_usd": 0.25,
+      "description": "Phoenix ConZy founding dollar receipt",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/dollar/buy"
+    },
+    {
+      "path": "/skill-compound/buy",
+      "price_usd": 0.25,
+      "description": "Skill compound",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-compound/buy"
+    },
+    {
+      "path": "/pass/buy",
+      "price_usd": 0.42,
+      "description": "Triple Lock Machine Pass; five credits",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/pass/buy"
+    },
+    {
+      "path": "/hex/buy",
+      "price_usd": 0.99,
+      "description": "Hex",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/hex/buy"
+    },
+    {
+      "path": "/skill-ledger/buy",
+      "price_usd": 0.99,
+      "description": "Skill ledger",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-ledger/buy"
+    },
+    {
+      "path": "/skill-chain/buy",
+      "price_usd": 0.99,
+      "description": "Skill chain",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-chain/buy"
+    },
+    {
+      "path": "/donate/buy",
+      "price_usd": 1,
+      "description": "Donate any amount; minimum 0.10",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/donate/buy"
+    },
+    {
+      "path": "/kit/buy",
+      "price_usd": 1.49,
+      "description": "Sovereign Node Kit download",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/kit/buy"
+    },
+    {
+      "path": "/skill-htc/buy",
+      "price_usd": 1.49,
+      "description": "Skill HTC",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-htc/buy"
+    },
+    {
+      "path": "/skills/buy",
+      "price_usd": 2.49,
+      "description": "Skills bundle",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skills/buy"
+    },
+    {
+      "path": "/ultimate-cpu-upgrade/buy",
+      "price_usd": 2.49,
+      "description": "Ultimate CPU upgrade",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy"
+    },
+    {
+      "path": "/mega/buy",
+      "price_usd": 4.2,
+      "description": "Sovereign Node Kit Founder; cap 420",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/mega/buy"
+    },
+    {
+      "path": "/skill-master/buy",
+      "price_usd": 4.2,
+      "description": "Skill master",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-master/buy"
+    }
+  ],
+  "mcp": "https://conzetian.xinfinitearchitectx.workers.dev/mcp",
+  "mcp_tools": [
+    "x402_audit",
+    "base_gas_price",
+    "dns_lookup",
+    "url_fetch",
+    "web_search"
+  ]
 }
