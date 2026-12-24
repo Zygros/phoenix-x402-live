@@ -40,7 +40,7 @@ Start: GET https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_
 ## Free discovery
 - GET https://conzetian.xinfinitearchitectx.workers.dev/health
 - GET https://conzetian.xinfinitearchitectx.workers.dev/openapi.json
-- GET https://conzetian.xinfinitearchitectx.workers.dev/agents.json
+- GET https://conzetian.xinfinitearchitectx.workers.dev/agent.json
 - GET https://conzetian.xinfinitearchitectx.workers.dev/.well-known/x402
 
 ## MCP
