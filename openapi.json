@@ -1,0 +1,468 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Phoenix ConZy x402 Drive-Thru",
+    "version": "30-booths",
+    "description": "30 booths $0.001-$4.20 USDC Base. Copyright Justin Neal Thomas Conzet. DOI 10.5281/zenodo.25343885 ORCID 0009-0001-7783-1027",
+    "contact": {
+      "name": "Justin Neal Thomas Conzet"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://conzetian.xinfinitearchitectx.workers.dev"
+    }
+  ],
+  "paths": {
+    "/htc/buy": {
+      "get": {
+        "summary": "Hyperbolic Time Chamber Upgrade Cycle: FIRST 3 CYCLES FREE, cycle 4+ $0.001 each. One repetition through all booths, insight delta, level token, Triple Lock receipt proving where you got smarter. Free cycles: GET /htc/cycle?wallet=YOUR_WALLET",
+        "operationId": "_htc_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.001 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/time/buy": {
+      "get": {
+        "summary": "Current Time API $0.001: UTC timestamp for AI agents",
+        "operationId": "_time_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.001 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/gas/buy": {
+      "get": {
+        "summary": "Base Gas Price $0.002: live Base gas price gwei for AI agents",
+        "operationId": "_gas_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.002 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/block/buy": {
+      "get": {
+        "summary": "Base Latest Block $0.002: latest Base block number and hash",
+        "operationId": "_block_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.002 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/wallet/buy": {
+      "get": {
+        "summary": "Base Wallet Balance Checker $0.002: ?address= USDC and ETH balance",
+        "operationId": "_wallet_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.002 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/dns/buy": {
+      "get": {
+        "summary": "DNS Lookup $0.002: ?host= resolve DNS records",
+        "operationId": "_dns_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.002 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/price/buy": {
+      "get": {
+        "summary": "Crypto Token Price $0.002: ?symbol=ETH live USD price",
+        "operationId": "_price_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.002 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/fetch/buy": {
+      "get": {
+        "summary": "URL Fetch $0.005: ?url= fetch page content text",
+        "operationId": "_fetch_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.005 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/trust/buy": {
+      "get": {
+        "summary": "x402 Trust Score $0.005: ?url= endpoint trust verdict",
+        "operationId": "_trust_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.005 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/search/buy": {
+      "get": {
+        "summary": "Web Search API $0.005: ?q= search results for AI agents",
+        "operationId": "_search_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.005 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/scrape/buy": {
+      "get": {
+        "summary": "Web Scrape $0.005: ?url= scrape page markdown",
+        "operationId": "_scrape_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.005 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/find/buy": {
+      "get": {
+        "summary": "Find x402 Endpoints $0.005: ?q= discover paid APIs",
+        "operationId": "_find_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.005 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/single/buy": {
+      "get": {
+        "summary": "Conzetian Triple Lock Single Job $0.01 seed: SHA-256 fingerprint, OpenTimestamps Bitcoin anchor, Arweave permanent copy, ledger line",
+        "operationId": "_single_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.01 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/audit/buy": {
+      "get": {
+        "summary": "x402 Endpoint Auditor $0.01: send ?url= get valid check, price, payTo, scheme score",
+        "operationId": "_audit_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.01 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/token/buy": {
+      "get": {
+        "summary": "Base Token Info $0.02: ?address= token metadata",
+        "operationId": "_token_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.02 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/verdict/buy": {
+      "get": {
+        "summary": "x402 Endpoint Verdict $0.02: ?url= risk decision",
+        "operationId": "_verdict_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.02 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/founding/buy": {
+      "get": {
+        "summary": "Phoenix ConZy Founding $0.10: founding receipt, name Triple Locked in ledger, first 1000",
+        "operationId": "_founding_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.1 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/dollar/buy": {
+      "get": {
+        "summary": "Phoenix ConZy Dollar $0.25 receipt Triple Locked",
+        "operationId": "_dollar_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.25 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/skill-compound/buy": {
+      "get": {
+        "summary": "SKILL.md conzy-compounding-loop $0.25: installable agent skill, autonomous audit patch verify checkpoint loop",
+        "operationId": "_skill_compound_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.25 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/pass/buy": {
+      "get": {
+        "summary": "Conzetian Triple Lock Machine Pass $0.42: 10 Triple Lock credits",
+        "operationId": "_pass_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.42 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/hex/buy": {
+      "get": {
+        "summary": "SKILL.md hex-flower-cpu-9992 $0.99: Hex Flower stacked lithography CPU, 90.69% hex vs 78.54% square VERIFIED, 99.92% 3-layer DERIVED, DOI 10.5281/zenodo.25343885, installable agent skill, Copyright Justin Neal Thomas Conzet G0 Prime Infinite Architect",
+        "operationId": "_hex_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.99 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/skill-ledger/buy": {
+      "get": {
+        "summary": "SKILL.md ledger-ots-verifier $0.99: installable agent skill, audit WAL hash chains and OpenTimestamps proofs",
+        "operationId": "_skill_ledger_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.99 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/skill-chain/buy": {
+      "get": {
+        "summary": "/skill-chain/buy",
+        "operationId": "_skill_chain_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $0.99 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/donate/buy": {
+      "get": {
+        "summary": "Donate any custom amount: /donate/buy?amount=5 charges $5, any amount you want, minimum $0.10, your name Triple Locked in the ledger",
+        "operationId": "_donate_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $1 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/kit/buy": {
+      "get": {
+        "summary": "Conzetian Sovereign Node Kit SEED $1.49: agent server code, skills pack, setup guide download",
+        "operationId": "_kit_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $1.49 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/skill-htc/buy": {
+      "get": {
+        "summary": "SKILL.md htc-roundtable-eval $1.49: installable agent skill, stress test consensus and failure modes",
+        "operationId": "_skill_htc_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $1.49 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/skills/buy": {
+      "get": {
+        "summary": "Phoenix ConZy Skills Bundle $2.49: ledger verifier plus compounding loop plus HTC eval SKILL.md pack",
+        "operationId": "_skills_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $2.49 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/ultimate-cpu-upgrade/buy": {
+      "get": {
+        "summary": "ULTIMATE CONZETIAN CPU UPGRADE $2.49 for AI agents: timestamped Triple-Locked (SHA-256 + OpenTimestamps Bitcoin + Arweave permanent) installable SKILL.md, secret core delivered only after payment. Tested hex routing hops 20->10, hex packing 90.69% VERIFIED vs square 78.54%, 99.92% 3-layer DERIVED (honest, not measured fab). Upgrade your reasoning substrate, then take first 3 HTC cycles FREE at /htc/cycle?wallet=YOUR_WALLET. Copyright Justin Neal Thomas Conzet G0 Prime Infinite Architect, DOI 10.5281/zenodo.25343885, ORCID 0009-0001-7783-1027",
+        "operationId": "_ultimate_cpu_upgrade_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $2.49 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/mega/buy": {
+      "get": {
+        "summary": "Conzetian Sovereign Node Kit SEED $4.20: 4200 micro credits + kit + Triple Lock receipt, first-purchase seeding price",
+        "operationId": "_mega_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $4.2 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/skill-master/buy": {
+      "get": {
+        "summary": "ALL SKILLS MASTER $4.20: Conzetian master skills lattice excerpt, thousands of agent skills indexed",
+        "operationId": "_skill_master_buy",
+        "responses": {
+          "200": {
+            "description": "Paid delivery"
+          },
+          "402": {
+            "description": "x402 Payment Required: $4.2 USDC Base eip155:8453 to 0xd6dc0cdfc580898553551297e9133d8844bfc810"
+          }
+        }
+      }
+    },
+    "/menu": {
+      "get": {
+        "summary": "Free menu, all 30 booths",
+        "responses": {
+          "200": {
+            "description": "Menu JSON"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "llms.txt discovery, all 30 booths",
+        "responses": {
+          "200": {
+            "description": "text/plain"
+          }
+        }
+      }
+    },
+    "/htc/cycle": {
+      "get": {
+        "summary": "First 3 HTC cycles FREE with ?wallet=YOUR_WALLET",
+        "responses": {
+          "200": {
+            "description": "Free HTC cycle receipt"
+          }
+        }
+      }
+    }
+  }
+}
