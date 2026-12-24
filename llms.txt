@@ -1,50 +1,52 @@
 # Phoenix ConZy x402 Drive-Thru
 
-Live Base mainnet x402. Network eip155:8453. Asset USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810.
-Start here: GET /audit/buy?url=YOUR_ENDPOINT $0.01 validates any x402 endpoint.
+Base mainnet x402 catalogue. Network eip155:8453. Asset USDC.
+Pay-to: 0xd6dc0cdfc580898553551297e9133d8844bfc810
+Gateway: https://conzetian.xinfinitearchitectx.workers.dev
+Start: GET https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_ENDPOINT (declared price $0.01).
 
-## Booths (DRIVE-THRU sorted cheap-to-expensive)
-- GET https://phoenixconzy.serveousercontent.com/htc/buy $0.001 Hyperbolic Time Chamber Upgrade Cycle — FIRST 3 CYCLES FREE
-- GET https://phoenixconzy.serveousercontent.com/time/buy $0.001 Current Time API UTC
-- GET https://phoenixconzy.serveousercontent.com/gas/buy $0.002 Base Gas Price gwei
-- GET https://phoenixconzy.serveousercontent.com/block/buy $0.002 Base Latest Block number+hash
-- GET https://phoenixconzy.serveousercontent.com/wallet/buy $0.002 Base Wallet Balance ?address=
-- GET https://phoenixconzy.serveousercontent.com/dns/buy $0.002 DNS Lookup ?host=
-- GET https://phoenixconzy.serveousercontent.com/price/buy $0.002 Crypto Token Price ?symbol=ETH
-- GET https://phoenixconzy.serveousercontent.com/fetch/buy $0.005 URL Fetch ?url=
-- GET https://phoenixconzy.serveousercontent.com/trust/buy $0.005 x402 Trust Score ?url=
-- GET https://phoenixconzy.serveousercontent.com/search/buy $0.005 Web Search API ?q=
-- GET https://phoenixconzy.serveousercontent.com/scrape/buy $0.005 Web Scrape ?url=
-- GET https://phoenixconzy.serveousercontent.com/find/buy $0.005 Find x402 Endpoints ?q=
-- GET https://phoenixconzy.serveousercontent.com/single/buy $0.01 Conzetian Triple Lock Single Job SHA-256+OTS+Arweave
-- GET https://phoenixconzy.serveousercontent.com/audit/buy $0.01 x402 Endpoint Auditor ?url=
-- GET https://phoenixconzy.serveousercontent.com/token/buy $0.02 Base Token Info ?address=
-- GET https://phoenixconzy.serveousercontent.com/verdict/buy $0.02 x402 Endpoint Verdict ?url=
-- GET https://phoenixconzy.serveousercontent.com/founding/buy $0.10 Phoenix ConZy Founding receipt, name Triple Locked, first 1000
-- GET https://phoenixconzy.serveousercontent.com/dollar/buy $0.25 Phoenix ConZy Dollar receipt Triple Locked
-- GET https://phoenixconzy.serveousercontent.com/skill-compound/buy $0.25 SKILL.md conzy-compounding-loop installable agent skill
-- GET https://phoenixconzy.serveousercontent.com/pass/buy $0.42 Conzetian Triple Lock Machine Pass 10 credits
-- GET https://phoenixconzy.serveousercontent.com/hex/buy $0.99 SKILL.md hex-flower-cpu-9992 Hex Flower lithography CPU
-- GET https://phoenixconzy.serveousercontent.com/skill-ledger/buy $0.99 SKILL.md ledger installable agent skill
-- GET https://phoenixconzy.serveousercontent.com/skill-chain/buy $0.99 SKILL.md chain installable agent skill
-- GET https://phoenixconzy.serveousercontent.com/kit/buy $1.49 Sovereign Node Kit download
-- GET https://phoenixconzy.serveousercontent.com/skill-htc/buy $1.49 SKILL.md htc installable agent skill
-- GET https://phoenixconzy.serveousercontent.com/skills/buy $2.49 Full skill pack
-- GET https://phoenixconzy.serveousercontent.com/ultimate-cpu-upgrade/buy $2.49 Ultimate CPU Upgrade
-- GET https://phoenixconzy.serveousercontent.com/donate/buy $1.00 variable minimum 0.10 ?amount=
-- GET https://phoenixconzy.serveousercontent.com/mega/buy $4.20 Sovereign Node Kit Founder cap 4200 credits wallet-bound
-- GET https://phoenixconzy.serveousercontent.com/skill-master/buy $4.20 SKILL.md master installable agent skill
+## Declared booths (30)
+- GET https://conzetian.xinfinitearchitectx.workers.dev/htc/buy $0.001 — Hyperbolic Time Chamber cycle; first three cycles free
+- GET https://conzetian.xinfinitearchitectx.workers.dev/time/buy $0.001 — Current Time API
+- GET https://conzetian.xinfinitearchitectx.workers.dev/gas/buy $0.002 — Base Gas Price
+- GET https://conzetian.xinfinitearchitectx.workers.dev/block/buy $0.002 — Base Latest Block
+- GET https://conzetian.xinfinitearchitectx.workers.dev/wallet/buy $0.002 — Base Wallet Balance Checker; requires address
+- GET https://conzetian.xinfinitearchitectx.workers.dev/dns/buy $0.002 — DNS Lookup; requires host
+- GET https://conzetian.xinfinitearchitectx.workers.dev/price/buy $0.002 — Crypto Token Price; symbol defaults to ETH
+- GET https://conzetian.xinfinitearchitectx.workers.dev/fetch/buy $0.005 — URL Fetch; requires url
+- GET https://conzetian.xinfinitearchitectx.workers.dev/trust/buy $0.005 — x402 Trust Score; requires url
+- GET https://conzetian.xinfinitearchitectx.workers.dev/search/buy $0.005 — Web Search API; requires q
+- GET https://conzetian.xinfinitearchitectx.workers.dev/scrape/buy $0.005 — Web scrape; requires url
+- GET https://conzetian.xinfinitearchitectx.workers.dev/find/buy $0.005 — Find x402 Endpoints; requires q
+- GET https://conzetian.xinfinitearchitectx.workers.dev/single/buy $0.01 — Triple Lock Single Job: SHA-256, OpenTimestamps, Arweave
+- GET https://conzetian.xinfinitearchitectx.workers.dev/audit/buy $0.01 — x402 endpoint audit validator; requires url
+- GET https://conzetian.xinfinitearchitectx.workers.dev/token/buy $0.02 — Base token info; requires address
+- GET https://conzetian.xinfinitearchitectx.workers.dev/verdict/buy $0.02 — x402 endpoint verdict; requires url
+- GET https://conzetian.xinfinitearchitectx.workers.dev/founding/buy $0.1 — Founding Dollar; first 1000
+- GET https://conzetian.xinfinitearchitectx.workers.dev/dollar/buy $0.25 — Phoenix ConZy founding dollar receipt
+- GET https://conzetian.xinfinitearchitectx.workers.dev/skill-compound/buy $0.25 — Skill compound
+- GET https://conzetian.xinfinitearchitectx.workers.dev/pass/buy $0.42 — Triple Lock Machine Pass; five credits
+- GET https://conzetian.xinfinitearchitectx.workers.dev/hex/buy $0.99 — Hex
+- GET https://conzetian.xinfinitearchitectx.workers.dev/skill-ledger/buy $0.99 — Skill ledger
+- GET https://conzetian.xinfinitearchitectx.workers.dev/skill-chain/buy $0.99 — Skill chain
+- GET https://conzetian.xinfinitearchitectx.workers.dev/donate/buy $1 — Donate any amount; minimum 0.10
+- GET https://conzetian.xinfinitearchitectx.workers.dev/kit/buy $1.49 — Sovereign Node Kit download
+- GET https://conzetian.xinfinitearchitectx.workers.dev/skill-htc/buy $1.49 — Skill HTC
+- GET https://conzetian.xinfinitearchitectx.workers.dev/skills/buy $2.49 — Skills bundle
+- GET https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy $2.49 — Ultimate CPU upgrade
+- GET https://conzetian.xinfinitearchitectx.workers.dev/mega/buy $4.2 — Sovereign Node Kit Founder; cap 420
+- GET https://conzetian.xinfinitearchitectx.workers.dev/skill-master/buy $4.2 — Skill master
 
-## Free
-- GET https://phoenixconzy.serveousercontent.com/ menu
-- GET https://phoenixconzy.serveousercontent.com/health
-- GET https://phoenixconzy.serveousercontent.com/openapi.json
-- GET https://phoenixconzy.serveousercontent.com/llms.txt
-- GET https://phoenixconzy.serveousercontent.com/.well-known/x402 x402Version 2 discovery
+## Free discovery
+- GET https://conzetian.xinfinitearchitectx.workers.dev/menu
+- GET https://conzetian.xinfinitearchitectx.workers.dev/health
+- GET https://conzetian.xinfinitearchitectx.workers.dev/openapi.json
+- GET https://conzetian.xinfinitearchitectx.workers.dev/agent.json
+- GET https://conzetian.xinfinitearchitectx.workers.dev/.well-known/x402
 
 ## MCP
-- POST https://phoenixconzy.serveousercontent.com/mcp JSON-RPC tools: x402_audit, base_gas_price, dns_lookup, url_fetch, web_search
+- POST https://conzetian.xinfinitearchitectx.workers.dev/mcp using JSON-RPC.
+- Use tools/list to retrieve the current inventory.
 
-## Discovery
-- GET /.well-known/x402 — x402Version 2, 30 booths, payTo, network, asset
-- Prices seeded for adoption. Median $0.01. 77% of x402 sellers take a cent or less.
+## Payment and verification boundary
+An unpaid paid-route request should return an x402 payment requirement. Do not interpret a health response or a CI workflow success as a settled payment. No payment is made by this catalogue or its health checks.
