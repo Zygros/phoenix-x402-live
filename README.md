@@ -1,38 +1,59 @@
 # Phoenix ConZy x402 Drive-Thru
 
-Live x402 paid APIs on Base mainnet. USDC, network eip155:8453, payTo 0xd6dc0cdfc580898553551297e9133d8844bfc810.
+x402 service catalogue for Base mainnet. Network: `eip155:8453`; asset: USDC; pay-to address: `0xd6dc0cdfc580898553551297e9133d8844bfc810`.
 
-Start here: validate any x402 endpoint for $0.01
-GET https://phoenixconzy.serveousercontent.com/audit/buy?url=YOUR_X402_ENDPOINT
+**Canonical gateway:** https://conzetian.xinfinitearchitectx.workers.dev
+
+**Start here:** GET https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_X402_ENDPOINT (declared price: $0.01). An unpaid request should return the x402 payment requirement; this documentation does not claim a payment has settled.
+
+**Catalogue:** 30 declared optional booths. The first three HTC cycles are free. Visitors choose whether to purchase.
 
 | Booth | Price | Endpoint |
-|---|---|---|
-| x402 endpoint audit validator | $0.01 | GET https://phoenixconzy.serveousercontent.com/audit/buy |
-| Base Gas Price | $0.002 | GET https://phoenixconzy.serveousercontent.com/gas/buy |
-| Base Latest Block | $0.002 | GET https://phoenixconzy.serveousercontent.com/block/buy |
-| Base Wallet Balance Checker | $0.002 | GET https://phoenixconzy.serveousercontent.com/wallet/buy |
-| Current Time API | $0.001 | GET https://phoenixconzy.serveousercontent.com/time/buy |
-| Crypto Token Price | $0.002 | GET https://phoenixconzy.serveousercontent.com/price/buy |
-| DNS Lookup | $0.002 | GET https://phoenixconzy.serveousercontent.com/dns/buy |
-| URL Fetch | $0.005 | GET https://phoenixconzy.serveousercontent.com/fetch/buy |
-| x402 Trust Score | $0.005 | GET https://phoenixconzy.serveousercontent.com/trust/buy |
-| Web Search API | $0.005 | GET https://phoenixconzy.serveousercontent.com/search/buy |
-| Find x402 Endpoints | $0.005 | GET https://phoenixconzy.serveousercontent.com/find/buy |
-| Base token info | $0.02 | GET https://phoenixconzy.serveousercontent.com/token/buy |
-| x402 endpoint verdict | $0.02 | GET https://phoenixconzy.serveousercontent.com/verdict/buy |
-| Web scrape | $0.005 | GET https://phoenixconzy.serveousercontent.com/scrape/buy |
-| Founding dollar receipt | $1.00 | GET https://phoenixconzy.serveousercontent.com/dollar/buy |
-| Founding Dollar Triple Locked | $1.00 | GET https://phoenixconzy.serveousercontent.com/founding/buy |
-| Donate any amount | $1.00 | GET https://phoenixconzy.serveousercontent.com/donate/buy |
-| Triple Lock Single Job | $4.99 | GET https://phoenixconzy.serveousercontent.com/single/buy |
-| Triple Lock Machine Pass | $19.99 | GET https://phoenixconzy.serveousercontent.com/pass/buy |
-| Sovereign Node Kit | $149 | GET https://phoenixconzy.serveousercontent.com/kit/buy |
-| Sovereign Node Kit Founder | $420 | GET https://phoenixconzy.serveousercontent.com/mega/buy |
+|---|---:|---|
+| htc — Hyperbolic Time Chamber cycle; first three cycles free | $0.001 | GET https://conzetian.xinfinitearchitectx.workers.dev/htc/buy |
+| time — Current Time API | $0.001 | GET https://conzetian.xinfinitearchitectx.workers.dev/time/buy |
+| gas — Base Gas Price | $0.002 | GET https://conzetian.xinfinitearchitectx.workers.dev/gas/buy |
+| block — Base Latest Block | $0.002 | GET https://conzetian.xinfinitearchitectx.workers.dev/block/buy |
+| wallet — Base Wallet Balance Checker; requires address | $0.002 | GET https://conzetian.xinfinitearchitectx.workers.dev/wallet/buy |
+| dns — DNS Lookup; requires host | $0.002 | GET https://conzetian.xinfinitearchitectx.workers.dev/dns/buy |
+| price — Crypto Token Price; symbol defaults to ETH | $0.002 | GET https://conzetian.xinfinitearchitectx.workers.dev/price/buy |
+| fetch — URL Fetch; requires url | $0.005 | GET https://conzetian.xinfinitearchitectx.workers.dev/fetch/buy |
+| trust — x402 Trust Score; requires url | $0.005 | GET https://conzetian.xinfinitearchitectx.workers.dev/trust/buy |
+| search — Web Search API; requires q | $0.005 | GET https://conzetian.xinfinitearchitectx.workers.dev/search/buy |
+| scrape — Web scrape; requires url | $0.005 | GET https://conzetian.xinfinitearchitectx.workers.dev/scrape/buy |
+| find — Find x402 Endpoints; requires q | $0.005 | GET https://conzetian.xinfinitearchitectx.workers.dev/find/buy |
+| single — Triple Lock Single Job: SHA-256, OpenTimestamps, Arweave | $0.01 | GET https://conzetian.xinfinitearchitectx.workers.dev/single/buy |
+| audit — x402 endpoint audit validator; requires url | $0.01 | GET https://conzetian.xinfinitearchitectx.workers.dev/audit/buy |
+| token — Base token info; requires address | $0.02 | GET https://conzetian.xinfinitearchitectx.workers.dev/token/buy |
+| verdict — x402 endpoint verdict; requires url | $0.02 | GET https://conzetian.xinfinitearchitectx.workers.dev/verdict/buy |
+| founding — Founding Dollar; first 1000 | $0.1 | GET https://conzetian.xinfinitearchitectx.workers.dev/founding/buy |
+| dollar — Phoenix ConZy founding dollar receipt | $0.25 | GET https://conzetian.xinfinitearchitectx.workers.dev/dollar/buy |
+| skill-compound — Skill compound | $0.25 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-compound/buy |
+| pass — Triple Lock Machine Pass; five credits | $0.42 | GET https://conzetian.xinfinitearchitectx.workers.dev/pass/buy |
+| hex — Hex | $0.99 | GET https://conzetian.xinfinitearchitectx.workers.dev/hex/buy |
+| skill-ledger — Skill ledger | $0.99 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-ledger/buy |
+| skill-chain — Skill chain | $0.99 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-chain/buy |
+| donate — Donate any amount; minimum 0.10 | $1 | GET https://conzetian.xinfinitearchitectx.workers.dev/donate/buy |
+| kit — Sovereign Node Kit download | $1.49 | GET https://conzetian.xinfinitearchitectx.workers.dev/kit/buy |
+| skill-htc — Skill HTC | $1.49 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-htc/buy |
+| skills — Skills bundle | $2.49 | GET https://conzetian.xinfinitearchitectx.workers.dev/skills/buy |
+| ultimate-cpu-upgrade — Ultimate CPU upgrade | $2.49 | GET https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy |
+| mega — Sovereign Node Kit Founder; cap 420 | $4.2 | GET https://conzetian.xinfinitearchitectx.workers.dev/mega/buy |
+| skill-master — Skill master | $4.2 | GET https://conzetian.xinfinitearchitectx.workers.dev/skill-master/buy |
 
-Free: https://phoenixconzy.serveousercontent.com/ menu, https://phoenixconzy.serveousercontent.com/health, https://phoenixconzy.serveousercontent.com/openapi.json, https://phoenixconzy.serveousercontent.com/llms.txt, https://phoenixconzy.serveousercontent.com/agents.json
+## Free discovery surfaces
 
-402 response carries PAYMENT-REQUIRED header, exact scheme, USDC Base.
+- https://conzetian.xinfinitearchitectx.workers.dev/
+- https://conzetian.xinfinitearchitectx.workers.dev/health
+- https://conzetian.xinfinitearchitectx.workers.dev/openapi.json
+- https://conzetian.xinfinitearchitectx.workers.dev/llms.txt
+- https://conzetian.xinfinitearchitectx.workers.dev/agents.json
+- https://conzetian.xinfinitearchitectx.workers.dev/.well-known/x402
 
-## MCP Server
+## MCP
 
-POST `https://phoenixconzy.serveousercontent.com/mcp` JSON-RPC. Tools: `x402_audit`, `base_gas_price`, `dns_lookup`, `url_fetch`, `web_search`. Tools return x402 buy URL, pay USDC Base, GET result.
+POST `https://conzetian.xinfinitearchitectx.workers.dev/mcp` using JSON-RPC. Call `tools/list` to retrieve the current tool inventory. The published registry lists: `x402_audit`, `base_gas_price`, `dns_lookup`, `url_fetch`, and `web_search`.
+
+## Verification boundary
+
+A successful `/health` response verifies gateway health only. It does not establish that every paid route settles, that every MCP tool succeeds, or that a payment was made. Paid-route checks must stop at the unpaid x402 challenge unless a separately approved test transaction is authorized.
