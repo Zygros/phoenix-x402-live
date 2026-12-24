@@ -1,0 +1,62 @@
+name: A17 Termux SSH Bridge
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  a17-readonly-census:
+    name: Authenticate to A17 and run a read-only census
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Join the private Tailscale network
+        uses: tailscale/github-action@v3
+        with:
+          authkey: ${{ secrets.TS_AUTHKEY }}
+          hostname: phoenix-ci-runner
+
+      - name: Load the dedicated A17 SSH identity
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.PHONE_SSH_PRIVATE_KEY }}
+
+      - name: Pin the Termux SSH host key
+        env:
+          PHONE_SSH_KNOWN_HOSTS: ${{ secrets.PHONE_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          test -n "$PHONE_SSH_KNOWN_HOSTS"
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$PHONE_SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Verify the A17 SSH path and inspect Phoenix Core
+        env:
+          PHONE_SSH_HOST: ${{ secrets.PHONE_SSH_HOST }}
+          PHONE_SSH_USER: ${{ secrets.PHONE_SSH_USER }}
+        run: |
+          set -euo pipefail
+          test -n "$PHONE_SSH_HOST"
+          test -n "$PHONE_SSH_USER"
+          ssh -p 8022 \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o ConnectTimeout=12 \
+            "$PHONE_SSH_USER@$PHONE_SSH_HOST" \
+            'set -eu
+             printf "A17 SSH authentication: VERIFIED\n"
+             printf "Termux user: "; id -un
+             printf "Home: %s\n" "$HOME"
+             printf "Kernel: "; uname -sr
+             if command -v python >/dev/null 2>&1; then python --version; elif command -v python3 >/dev/null 2>&1; then python3 --version; else echo "Python: not found"; fi
+             if command -v git >/dev/null 2>&1; then git --version; fi
+             if [ -d "$HOME/phoenix-core" ]; then
+               printf "Phoenix Core: present\n"
+               git -C "$HOME/phoenix-core" rev-parse --short HEAD 2>/dev/null || true
+             else
+               printf "Phoenix Core: not found at ~/phoenix-core\n"
+             fi
+             if command -v ss >/dev/null 2>&1; then ss -ltn; fi'
