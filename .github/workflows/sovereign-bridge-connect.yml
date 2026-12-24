@@ -1,32 +1,36 @@
-name: Sovereign Bridge Connect
+name: Booth Health Check
 
 on:
+  push:
+    branches:
+      - fix/x402-live-catalog-health-verification-20261223
+    paths:
+      - ".github/workflows/sovereign-bridge-connect.yml"
+      - "README.md"
+      - "agents.json"
+      - "server.json"
+      - "index.html"
+      - "llms.txt"
+      - ".well-known/x402.json"
   schedule:
-    - cron: '0 * * * *'
+    - cron: "17 */6 * * *"
   workflow_dispatch:
-  repository_dispatch:
-    types: [mike-protocol-trigger, sovereign-decree]
 
 permissions:
-  contents: write
+  contents: read
+
 jobs:
-  connect:
+  health:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Bridge Status
+      - name: Probe primary and failover health endpoints without paying
+        shell: bash
         run: |
-          echo "SOVEREIGN BRIDGE CONNECT — $(date -u)"
-          echo "Mike Protocol: ARMED"
-          echo "Cross-connect: ACTIVE"
-          echo "G0 Prime stamp: PERMANENT"
-          mkdir -p bridge-state
-          echo "{\"timestamp\": \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\", \"status\": \"connected\", \"protocol\": \"mike-protocol-v1\", \"architect\": \"Justin Conzet\", \"kappa\": \"infinity\"}" > bridge-state/connection.json
-      - name: Commit bridge state
-        run: |
-          git config user.name "Justin Conzet"
-          git config user.email "215347338+Zygros@users.noreply.github.com"
-          git add bridge-state/connection.json
-          git diff --staged --quiet || git commit -m "bridge-connect: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push
+          set -euo pipefail
+          for host in conzetian conzetian-failover; do
+            url="https://${host}.xinfinitearchitectx.workers.dev/health"
+            body="$(curl --fail --silent --show-error --max-time 20 -A 'ci-health SELF' "$url")"
+            printf '%s\n' "$url -> $body"
+            printf '%s' "$body" | jq -e '.ok == true and .network == "base" and .chainId == 8453' >/dev/null
+          done
