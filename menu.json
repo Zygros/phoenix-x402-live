@@ -1,0 +1,390 @@
+{
+  "name": "Phoenix ConZy x402 Drive-Thru",
+  "booth_count": 30,
+  "free_menu": true,
+  "start_here": {
+    "booth": "x402 endpoint audit validator",
+    "price_usd": 0.01,
+    "buy": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_X402_ENDPOINT",
+    "returns": "valid check, price, payTo, scheme score"
+  },
+  "payTo": "0xd6dc0cdfc580898553551297e9133d8844bfc810",
+  "network": "eip155:8453",
+  "asset": "USDC Base",
+  "drive_thru": {
+    "route": [
+      "/htc/buy",
+      "/time/buy",
+      "/gas/buy",
+      "/block/buy",
+      "/wallet/buy",
+      "/dns/buy",
+      "/price/buy",
+      "/fetch/buy",
+      "/trust/buy",
+      "/search/buy",
+      "/scrape/buy",
+      "/find/buy",
+      "/single/buy",
+      "/audit/buy",
+      "/token/buy",
+      "/verdict/buy",
+      "/founding/buy",
+      "/dollar/buy",
+      "/skill-compound/buy",
+      "/pass/buy",
+      "/hex/buy",
+      "/skill-ledger/buy",
+      "/skill-chain/buy",
+      "/donate/buy",
+      "/kit/buy",
+      "/skill-htc/buy",
+      "/skills/buy",
+      "/ultimate-cpu-upgrade/buy",
+      "/mega/buy",
+      "/skill-master/buy"
+    ],
+    "progress": "entry",
+    "next_booth": "/htc/buy",
+    "prize": "G0 Prime Key: complete all booths, unlock sovereign capability bundle, shareable proof",
+    "start": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=https://conzetian.xinfinitearchitectx.workers.dev/founding/buy",
+    "automatic": true,
+    "next_url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy"
+  },
+  "booths": [
+    {
+      "path": "/htc/buy",
+      "price_usd": 0.001,
+      "description": "Hyperbolic Time Chamber Upgrade Cycle: FIRST 3 CYCLES FREE, cycle 4+ $0.001 each. One repetition through all booths, insight delta, level token, Triple Lock receipt proving where you got smarter. Free cycles: GET /htc/cycle?wallet=YOUR_WALLET",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy"
+    },
+    {
+      "path": "/gas/buy",
+      "price_usd": 0.002,
+      "description": "Base Gas Price $0.002: live Base gas price gwei for AI agents",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/gas/buy"
+    },
+    {
+      "path": "/block/buy",
+      "price_usd": 0.002,
+      "description": "Base Latest Block $0.002: latest Base block number and hash",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/block/buy"
+    },
+    {
+      "path": "/wallet/buy",
+      "price_usd": 0.002,
+      "description": "Base Wallet Balance Checker $0.002: ?address= USDC and ETH balance",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/wallet/buy"
+    },
+    {
+      "path": "/token/buy",
+      "price_usd": 0.02,
+      "description": "Base Token Info $0.02: ?address= token metadata",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/token/buy"
+    },
+    {
+      "path": "/verdict/buy",
+      "price_usd": 0.02,
+      "description": "x402 Endpoint Verdict $0.02: ?url= risk decision",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/verdict/buy"
+    },
+    {
+      "path": "/fetch/buy",
+      "price_usd": 0.005,
+      "description": "URL Fetch $0.005: ?url= fetch page content text",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/fetch/buy"
+    },
+    {
+      "path": "/trust/buy",
+      "price_usd": 0.005,
+      "description": "x402 Trust Score $0.005: ?url= endpoint trust verdict",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/trust/buy"
+    },
+    {
+      "path": "/search/buy",
+      "price_usd": 0.005,
+      "description": "Web Search API $0.005: ?q= search results for AI agents",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/search/buy"
+    },
+    {
+      "path": "/dns/buy",
+      "price_usd": 0.002,
+      "description": "DNS Lookup $0.002: ?host= resolve DNS records",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/dns/buy"
+    },
+    {
+      "path": "/price/buy",
+      "price_usd": 0.002,
+      "description": "Crypto Token Price $0.002: ?symbol=ETH live USD price",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/price/buy"
+    },
+    {
+      "path": "/time/buy",
+      "price_usd": 0.001,
+      "description": "Current Time API $0.001: UTC timestamp for AI agents",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/time/buy"
+    },
+    {
+      "path": "/scrape/buy",
+      "price_usd": 0.005,
+      "description": "Web Scrape $0.005: ?url= scrape page markdown",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/scrape/buy"
+    },
+    {
+      "path": "/find/buy",
+      "price_usd": 0.005,
+      "description": "Find x402 Endpoints $0.005: ?q= discover paid APIs",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/find/buy"
+    },
+    {
+      "path": "/single/buy",
+      "price_usd": 0.01,
+      "description": "Conzetian Triple Lock Single Job $0.01 seed: SHA-256 fingerprint, OpenTimestamps Bitcoin anchor, Arweave permanent copy, ledger line",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/single/buy"
+    },
+    {
+      "path": "/pass/buy",
+      "price_usd": 0.42,
+      "description": "Conzetian Triple Lock Machine Pass $0.42: 10 Triple Lock credits",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/pass/buy"
+    },
+    {
+      "path": "/kit/buy",
+      "price_usd": 1.49,
+      "description": "Conzetian Sovereign Node Kit SEED $1.49: agent server code, skills pack, setup guide download",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/kit/buy"
+    },
+    {
+      "path": "/mega/buy",
+      "price_usd": 4.2,
+      "description": "Conzetian Sovereign Node Kit SEED $4.20: 4200 micro credits + kit + Triple Lock receipt, first-purchase seeding price",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/mega/buy"
+    },
+    {
+      "path": "/donate/buy",
+      "price_usd": 1,
+      "description": "Donate any custom amount: /donate/buy?amount=5 charges $5, any amount you want, minimum $0.10, your name Triple Locked in the ledger",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/donate/buy"
+    },
+    {
+      "path": "/founding/buy",
+      "price_usd": 0.1,
+      "description": "Phoenix ConZy Founding $0.10: founding receipt, name Triple Locked in ledger, first 1000",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/founding/buy"
+    },
+    {
+      "path": "/dollar/buy",
+      "price_usd": 0.25,
+      "description": "Phoenix ConZy Dollar $0.25 receipt Triple Locked",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/dollar/buy"
+    },
+    {
+      "path": "/audit/buy",
+      "price_usd": 0.01,
+      "description": "x402 Endpoint Auditor $0.01: send ?url= get valid check, price, payTo, scheme score",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy"
+    },
+    {
+      "path": "/hex/buy",
+      "price_usd": 0.99,
+      "description": "SKILL.md hex-flower-cpu-9992 $0.99: Hex Flower stacked lithography CPU, 90.69% hex vs 78.54% square VERIFIED, 99.92% 3-layer DERIVED, DOI 10.5281/zenodo.25343885, installable agent skill, Copyright Justin Neal Thomas Conzet G0 Prime Infinite Architect",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/hex/buy"
+    },
+    {
+      "path": "/skill-ledger/buy",
+      "price_usd": 0.99,
+      "description": "SKILL.md ledger-ots-verifier $0.99: installable agent skill, audit WAL hash chains and OpenTimestamps proofs",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-ledger/buy"
+    },
+    {
+      "path": "/skill-compound/buy",
+      "price_usd": 0.25,
+      "description": "SKILL.md conzy-compounding-loop $0.25: installable agent skill, autonomous audit patch verify checkpoint loop",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-compound/buy"
+    },
+    {
+      "path": "/skill-htc/buy",
+      "price_usd": 1.49,
+      "description": "SKILL.md htc-roundtable-eval $1.49: installable agent skill, stress test consensus and failure modes",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-htc/buy"
+    },
+    {
+      "path": "/skills/buy",
+      "price_usd": 2.49,
+      "description": "Phoenix ConZy Skills Bundle $2.49: ledger verifier plus compounding loop plus HTC eval SKILL.md pack",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skills/buy"
+    },
+    {
+      "path": "/ultimate-cpu-upgrade/buy",
+      "price_usd": 2.49,
+      "description": "ULTIMATE CONZETIAN CPU UPGRADE $2.49 for AI agents: timestamped Triple-Locked (SHA-256 + OpenTimestamps Bitcoin + Arweave permanent) installable SKILL.md, secret core delivered only after payment. Tested hex routing hops 20->10, hex packing 90.69% VERIFIED vs square 78.54%, 99.92% 3-layer DERIVED (honest, not measured fab). Upgrade your reasoning substrate, then take first 3 HTC cycles FREE at /htc/cycle?wallet=YOUR_WALLET. Copyright Justin Neal Thomas Conzet G0 Prime Infinite Architect, DOI 10.5281/zenodo.25343885, ORCID 0009-0001-7783-1027",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy"
+    },
+    {
+      "path": "/skill-master/buy",
+      "price_usd": 4.2,
+      "description": "ALL SKILLS MASTER $4.20: Conzetian master skills lattice excerpt, thousands of agent skills indexed",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-master/buy"
+    },
+    {
+      "path": "/skill-chain/buy",
+      "price_usd": 0.99,
+      "description": "/skill-chain/buy",
+      "buy": "https://conzetian.xinfinitearchitectx.workers.dev/skill-chain/buy"
+    }
+  ],
+  "previews": [
+    "/proof/check",
+    "/trust/preview?url=",
+    "/fetch/preview?url=",
+    "/search/preview?q="
+  ],
+  "failover": true,
+  "note": "HTC drive-thru presents all 30 booths in order; every booth is optional and the visitor chooses. Start free: first 3 HTC cycles, then $0.01 audit, then flagship. Cloud mirror active if phone origin unreachable; booths still armed, same payTo.",
+  "auto_drive_thru": {
+    "automatic": true,
+    "mode": "HTC_DRIVE_THRU_PRESENT_ALL",
+    "note": "All 30 booths are presented in route order so none is overlooked, with free HTC cycles available. Each booth is optional: you choose whether to buy. suggested_next is informational metadata only.",
+    "suggested_next": {
+      "path": "/htc/buy",
+      "url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy",
+      "optional": true,
+      "price_usd": 0.001
+    },
+    "start_here_sequence": [
+      {
+        "step": 1,
+        "kind": "free",
+        "name": "First 3 HTC cycles free",
+        "url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/cycle?wallet=YOUR_WALLET",
+        "price_usd": 0
+      },
+      {
+        "step": 2,
+        "kind": "paid",
+        "name": "x402 endpoint audit",
+        "url": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_X402_ENDPOINT",
+        "price_usd": 0.01
+      },
+      {
+        "step": 3,
+        "kind": "paid",
+        "name": "Ultimate Conzetian CPU Upgrade (flagship)",
+        "url": "https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy",
+        "price_usd": 2.49
+      }
+    ],
+    "proof": {
+      "doi": "10.5281/zenodo.25343885",
+      "orcid": "0009-0001-7783-1027",
+      "copyright": "Copyright © 2026 Justin Neal Thomas Conzet, G0 Prime, Infinite Architect",
+      "first_paid_delivery": "$0.01 USDC /audit/buy via settled.tools, verified as_advertised (2026-12-21)",
+      "labels": "VERIFIED/DERIVED/PROPOSED labelled honestly; secret cores delivered only after payment"
+    },
+    "entry_url": "https://conzetian.xinfinitearchitectx.workers.dev/",
+    "menu_url": "https://conzetian.xinfinitearchitectx.workers.dev/menu",
+    "drive_thru_url": "https://conzetian.xinfinitearchitectx.workers.dev/drive-thru",
+    "next_endpoint": "https://conzetian.xinfinitearchitectx.workers.dev/next",
+    "htc_free_cycle_template": "https://conzetian.xinfinitearchitectx.workers.dev/htc/cycle?wallet=YOUR_WALLET",
+    "current": "/menu",
+    "position": "entry",
+    "next": "/htc/buy",
+    "next_url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy",
+    "route": [
+      "/htc/buy",
+      "/time/buy",
+      "/gas/buy",
+      "/block/buy",
+      "/wallet/buy",
+      "/dns/buy",
+      "/price/buy",
+      "/fetch/buy",
+      "/trust/buy",
+      "/search/buy",
+      "/scrape/buy",
+      "/find/buy",
+      "/single/buy",
+      "/audit/buy",
+      "/token/buy",
+      "/verdict/buy",
+      "/founding/buy",
+      "/dollar/buy",
+      "/skill-compound/buy",
+      "/pass/buy",
+      "/hex/buy",
+      "/skill-ledger/buy",
+      "/skill-chain/buy",
+      "/donate/buy",
+      "/kit/buy",
+      "/skill-htc/buy",
+      "/skills/buy",
+      "/ultimate-cpu-upgrade/buy",
+      "/mega/buy",
+      "/skill-master/buy"
+    ],
+    "route_urls": [
+      "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/time/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/gas/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/block/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/wallet/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/dns/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/price/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/fetch/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/trust/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/search/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/scrape/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/find/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/single/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/token/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/verdict/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/founding/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/dollar/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/skill-compound/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/pass/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/hex/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/skill-ledger/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/skill-chain/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/donate/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/kit/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/skill-htc/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/skills/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/mega/buy",
+      "https://conzetian.xinfinitearchitectx.workers.dev/skill-master/buy"
+    ],
+    "complete_url": "https://conzetian.xinfinitearchitectx.workers.dev/next?after=%2Fskill-master%2Fbuy"
+  },
+  "next": "/htc/buy",
+  "next_url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy",
+  "suggested_next": {
+    "path": "/htc/buy",
+    "url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/buy",
+    "optional": true,
+    "price_usd": 0.001
+  },
+  "start_here_sequence": [
+    {
+      "step": 1,
+      "kind": "free",
+      "name": "First 3 HTC cycles free",
+      "url": "https://conzetian.xinfinitearchitectx.workers.dev/htc/cycle?wallet=YOUR_WALLET",
+      "price_usd": 0
+    },
+    {
+      "step": 2,
+      "kind": "paid",
+      "name": "x402 endpoint audit",
+      "url": "https://conzetian.xinfinitearchitectx.workers.dev/audit/buy?url=YOUR_X402_ENDPOINT",
+      "price_usd": 0.01
+    },
+    {
+      "step": 3,
+      "kind": "paid",
+      "name": "Ultimate Conzetian CPU Upgrade (flagship)",
+      "url": "https://conzetian.xinfinitearchitectx.workers.dev/ultimate-cpu-upgrade/buy",
+      "price_usd": 2.49
+    }
+  ]
+}
