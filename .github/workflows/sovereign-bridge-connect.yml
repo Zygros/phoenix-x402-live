@@ -8,6 +8,7 @@ on:
       - ".github/workflows/sovereign-bridge-connect.yml"
       - "README.md"
       - "agents.json"
+      - "agent.json"
       - "server.json"
       - "index.html"
       - "llms.txt"
@@ -22,15 +23,29 @@ permissions:
 jobs:
   health:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Probe primary and failover health endpoints without paying
+      - name: Probe gateway aliases, discovery, and MCP without paying
         shell: bash
         run: |
           set -euo pipefail
           for host in conzetian conzetian-failover; do
-            url="https://${host}.xinfinitearchitectx.workers.dev/health"
-            body="$(curl --fail --silent --show-error --max-time 20 -A 'ci-health SELF' "$url")"
-            printf '%s\n' "$url -> $body"
-            printf '%s' "$body" | jq -e '.ok == true and .network == "base" and .chainId == 8453' >/dev/null
+            base="https://${host}.xinfinitearchitectx.workers.dev"
+            health="$(curl --fail --silent --show-error --max-time 20 -A 'ci-health SELF' "$base/health")"
+            printf '%s\n' "$base/health -> $health"
+            printf '%s' "$health" | jq -e '.ok == true and .network == "base" and .chainId == 8453' >/dev/null
+            failover="$(printf '%s' "$health" | jq -r '.failover // false')"
+            printf '| %s | health ok | failover=%s |\n' "$host" "$failover" >> "$GITHUB_STEP_SUMMARY"
+            if [[ "$host" == "conzetian" && "$failover" == "true" ]]; then
+              echo "::warning::Primary hostname is currently being served by the failover worker."
+            fi
+
+            discovery="$(curl --fail --silent --show-error --max-time 20 "$base/.well-known/x402")"
+            printf '%s' "$discovery" | jq -e '.x402Version == 2 and .booth_count == 30 and .payTo == "0xd6dc0cdfc580898553551297e9133d8844bfc810" and .network == "eip155:8453"' >/dev/null
+
+            agent="$(curl --fail --silent --show-error --max-time 20 "$base/agent.json")"
+            printf '%s' "$agent" | jq -e '.booth_count == 30 and .payTo == "0xd6dc0cdfc580898553551297e9133d8844bfc810"' >/dev/null
+
+            mcp="$(curl --fail --silent --show-error --max-time 20 "$base/mcp")"
+            printf '%s' "$mcp" | jq -e '.tools | length == 31' >/dev/null
           done
