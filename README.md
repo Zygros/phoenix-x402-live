@@ -54,6 +54,6 @@ x402 service catalogue for Base mainnet. Network: `eip155:8453`; asset: USDC; pa
 
 POST `https://conzetian.xinfinitearchitectx.workers.dev/mcp` using JSON-RPC. Call `tools/list` to retrieve the current tool inventory. The published registry lists: `x402_audit`, `base_gas_price`, `dns_lookup`, `url_fetch`, and `web_search`.
 
-## Verification boundary
+## Runtime discrepancies observed\n\nThe current failover MCP response describes the $0.42 pass as 10 credits, while this catalogue records five credits. It also describes the $4.20 founder offer as 4,200 micro-credits while the catalogue states a founder cap of 420. The live response is a failover snapshot; these values are intentionally not silently reconciled here. Confirm the authoritative entitlement and cap in the Worker runtime before purchase.\n\n## Verification boundary
 
 A successful `/health` response verifies gateway health only. It does not establish that every paid route settles, that every MCP tool succeeds, or that a payment was made. Paid-route checks must stop at the unpaid x402 challenge unless a separately approved test transaction is authorized.
