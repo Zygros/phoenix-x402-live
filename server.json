@@ -1,11 +1,11 @@
 {
- "name": "io.github.Zygros/phoenix-conzy-x402",
- "description": "21 live x402 booths Base: endpoint audit validator, gas, DNS, fetch, search. USDC pay per call.",
- "version": "1.0.0",
- "remotes": [
-  {
-   "type": "streamable-http",
-   "url": "https://phoenixconzy.serveousercontent.com/mcp"
-  }
- ]
+  "name": "io.github.Zygros/phoenix-conzy-x402",
+  "description": "30 declared x402 service booths on Base mainnet; USDC pay per call.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://conzetian.xinfinitearchitectx.workers.dev/mcp"
+    }
+  ]
 }
